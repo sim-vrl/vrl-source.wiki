@@ -2,5 +2,12 @@
 
 **Agenda:**
 
-* asia 1
-* asia 2 
+* Pääsyt ja oikeudet
+  * Github repoon on lisätty admineiksi: Tilli, josh ja Mr. January. 
+  * Kuka tahansa yllä olevista admineista voi kutsua uusia tekijöitä ja antaa oikeuksia
+  * Kuvalliset ohjeet lisätty miten kirjautua virtuaalikoneelle sekä miten päivittää koodit tästä reposta palvelimelle
+  * TODO: ohjeet miten kirjautua tietokantaan
+* Vastuualueet
+  * Kuka vastaa mistäkin
+* Muuta
+  * Minne kirjata bugit, Discord ei sovi kaikille
