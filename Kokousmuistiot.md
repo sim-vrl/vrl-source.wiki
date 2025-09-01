@@ -8,6 +8,8 @@
   * Kuka tahansa yllä olevista admineista voi kutsua uusia tekijöitä ja antaa oikeuksia
   * Kuvalliset ohjeet lisätty Discordiin (teknisen tiimin kanavalle) miten kirjautua virtuaalikoneelle sekä miten päivittää koodit tästä reposta palvelimelle
   * TODO: ohjeet miten kirjautua tietokantaan
+* Kehityskäytänteet
+  * esim: jokainen muutos branchin kautta, jokaisesta muutoksesta oltava issue, jne.
 * Vastuualueet
   * Kuka vastaa mistäkin
 * Muuta
