@@ -11,6 +11,8 @@
   * Tarvittavat oikeudet GitHubiin ja AWS:ään on näillä näkyvin kunnossa
   * AWS tunnuksen omaava pääsee käsiksi palvelimelle (jossa tuotantokoodit ovat) ja tietokantaan
 * Kehityskäytänteet
+  * Issuet kerätään 1-2vko sisällä tuen mailista ja "koodiongelmat" alueelta issueksi backlogille
+    * Prioriteetti, vastuuhenkilö, yms. voidaan katsoa viimeistään seuraavassa palaverissa
   * Jokaiselle muutokselle pitää olla issue, ei huuteluja muilla kanavilla
     * Ohjataan lähettämään joko vrl:n tukeen viesti tai Discordin kanavalle "koodiongelmat"
   * Luodaan branchi jokaiselle issuelle, nimetään "vrl-xxx" eli esim: "vrl-14"
