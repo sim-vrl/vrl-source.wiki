@@ -2,16 +2,20 @@
 
 **Agenda:**
 
-* Paikalla: ???
+* Paikalla: Tilli, josh, Dimma ja Mr. January
 * Pääsyt ja oikeudet
   * Github repoon on lisätty admineiksi: Tilli, josh ja Mr. January. 
+    * Dimma lisätään collaboraattoriksi
   * Kuka tahansa yllä olevista admineista voi kutsua uusia tekijöitä ja antaa oikeuksia
   * Kuvalliset ohjeet lisätty Discordiin (teknisen tiimin kanavalle) miten kirjautua virtuaalikoneelle sekä miten päivittää koodit tästä reposta palvelimelle
   * TODO: ohjeet miten kirjautua tietokantaan
 * Kehityskäytänteet
-  * esim: jokainen muutos branchin kautta, jokaisesta muutoksesta oltava issue, jne.
+  * Jokaiselle muutokselle pitää olla issue
+  * Luodaan branchi jokaiselle issuelle, nimetään "vrl-xxx" eli esim: "vrl-14"
+    * Kun muutos on valmis, mergetään issue branchi mainiin, joka viedään sitten palvelimelle
 * Vastuualueet
-  * Kuka vastaa mistäkin
+  * Tilli: kirjoittaa kokousmuistion, ohjeen/tiedotuksen foorumille miten issuet toimii ja miten niiden avulla voi seurata bugien/korjauksien/yms edistymistä
+  * Josh: 
 * Muuta
   * Minne kirjata bugit, Discord ei sovi kaikille
 * Seuraava palaveri: ???
