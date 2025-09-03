@@ -8,7 +8,7 @@
     * Dimma lisätään myös adminiksi
   * Kuka tahansa yllä olevista admineista voi kutsua uusia tekijöitä ja antaa oikeuksia
   * Kuvalliset ohjeet lisätty Discordiin (teknisen tiimin kanavalle) miten kirjautua virtuaalikoneelle sekä miten päivittää koodit tästä reposta palvelimelle
-  * Tarvittavat oikeudet GitHubiin ja AWS:ään on näillä näkyvin kunnossa
+  * Tarvittavat oikeudet GitHubiin ja AWS:ään on näillä näkyvin kunnossa kaikilla jotka tarvitsevat pääsyt
   * AWS tunnuksen omaava pääsee käsiksi palvelimelle (jossa tuotantokoodit ovat) ja tietokantaan
 * Kehityskäytänteet
   * Issuet kerätään 1-2vko sisällä tuen mailista ja "koodiongelmat" alueelta issueksi backlogille
