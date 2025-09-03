@@ -5,7 +5,7 @@
 * Paikalla: Tilli, josh, Dimma ja Mr. January
 * Pääsyt ja oikeudet
   * Github repoon on lisätty admineiksi: Tilli, josh ja Mr. January. 
-    * Dimma lisätään collaboraattoriksi
+    * Dimma lisätään myös adminiksi
   * Kuka tahansa yllä olevista admineista voi kutsua uusia tekijöitä ja antaa oikeuksia
   * Kuvalliset ohjeet lisätty Discordiin (teknisen tiimin kanavalle) miten kirjautua virtuaalikoneelle sekä miten päivittää koodit tästä reposta palvelimelle
   * Tarvittavat oikeudet GitHubiin ja AWS:ään on näillä näkyvin kunnossa
