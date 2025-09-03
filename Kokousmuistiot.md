@@ -25,6 +25,8 @@
 
 * Issuelistan ylläpito/hallinta: tätä voitaisiin käydä jatkossa kuukausittain läpi palaverissa
 
+* [Kanban Board, issuet](https://github.com/users/sim-vrl/projects/1)
+
 * Kenen vastuulla discordin sääntömuutosideat kanava?
 
 * Seuraava palaveri: lokakuun ekalla viikolla!
