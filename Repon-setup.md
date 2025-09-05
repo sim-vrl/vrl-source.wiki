@@ -1,4 +1,4 @@
-### Käyttöönotto
+**Käyttöönotto**
 - Kloonaa repo
 - Kopioi manuaalisesti Marsun reposta config_skeleton ja database_skeleton tiedostot 
   ➡️ nämä kansioon fuel/application/config/
@@ -17,11 +17,11 @@
 (ei taida olla välttämätön, tällä suljetaan kontit. itse suljin "varmuuden vuoksi" kun suoritin muutoksen Dockerfileen että varmasti muistan myös ajaa kontit takaisin käyntiin)
 
 
-### Ongelmat
+**Ongelmat**
 1. Composer on asennettu konttiin, mutta Dockerfilessä ei oo komentoa (tai se ei toimi), jolla asennetaan projektin riippuvuudet (terveisin tekoäly)
 2. fuel/application/composer.json tiedosto vaatii php-version 8.1 tai uudempi. Dockerfilessä php-versio on 7.4
 
-### Ratkaisut
+**Ratkaisut**
 
 - vaihdoin manuaalisesti juurikansion Dockerfilen php-version 7.4 -> 8.2 (rivi 1)
 - tekoäly ehdotti ajaa composer install -komento manuaalisesti Docker-kontin sisällä (yritin lisätä komennon Dockerfileen mutta ei lähtenyt sillä toimimaan):
@@ -38,7 +38,7 @@ _`cd /var/www/html/fuel/application/`_
 _Asenna riippuvuudet: Nyt voit suorittaa composer install -komennon. Tämä asentaa riippuvuudet ja luo vendor-kansion. (tai tässä tapauksessa vendor-kansiosta puuttuvat tiedostot):_
 _`composer install` "_
 
-### Ongelma 2.0 (ja ratkaisut)
+**Ongelma 2.0 (ja ratkaisut)**
 
 - Antaa database erroria, joka lähti toimimaan sillä että manuaalisesti poisti koko tietokannan PHPMyAdminissa (vrlv3 -> toiminnot -> tuhoa tietokanta), loi sen uudestaan (vasemmalta palkista new -> nimeä vrlv3 -> luo) & manuaalisesti toi sql-tiedostot (vrlv3 -> yläpalkista Tuonti -> tuo sql-tiedostot database-kansiosta järjestyksessä)
 
