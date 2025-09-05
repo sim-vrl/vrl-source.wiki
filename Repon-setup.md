@@ -5,13 +5,11 @@
 -> päivitä näiden sisältö readmen mukaan
 
 - käynnistä docker taustalle
-- aja komento: 
- docker compose up --build 
+- aja komento: _ docker compose up --build _
 
 - PHPMyAdmin toimii hyvin, mutta applikaatio ei pyöri localhostissa vaan antaa erroria
 
-- aja komento: 
- docker compose down --volumes 
+- aja komento:_ docker compose down --volumes _
 (ei taida olla välttämätön, tällä suljetaan kontit. itse suljin "varmuuden vuoksi" kun suoritin muutoksen Dockerfileen että varmasti muistan myös ajaa kontit takaisin käyntiin)
 
 ongelmat:
@@ -22,16 +20,16 @@ ongelmat:
 -> tekoäly ehdotti ratkaisuna ajaa composer install -komento manuaalisesti Docker-kontin sisällä (yritin lisätä komennon Dockerfileen mutta ei lähtenyt sillä toimimaan):
 
 "Varmista, että kontit ovat käynnissä: Avaa komentorivi ja siirry projektin juurihakemistoon. Aja komento, joka käynnistää kontit ja rakentaa tarvittaessa kuvan uudelleen:
- docker compose up --build 
+_ docker compose up --build _
 
-Siirry php-apache-konttiin: Avaa uusi komentorivi, ja aja seuraava komento, joka siirtää sinut interaktiiviseen komentotilaan. (huom mulla nimesi automaattisesti kontin php-apache -nimellä, mutta tietysti on mahdollisuus että se on jollain muullakin nimellä)
- docker exec -it php-apache /bin/bash 
+Siirry php-apache-konttiin: Avaa uusi komentorivi, ja aja seuraava komento, joka siirtää sinut interaktiiviseen komentotilaan. (huom mulla nimesi automaattisesti kontin php-apache -nimellä, mutta tietysti on mahdollisuus että se on jollain muullakin nimellä) :
+_ docker exec -it php-apache /bin/bash _
 
 Siirry projektin hakemistoon: Nyt olet kontin sisällä. Siirry fuel/application-hakemistoon, josta composer.json-tiedosto löytyy:
- cd /var/www/html/fuel/application/ 
+_ cd /var/www/html/fuel/application/ _
 
 Asenna riippuvuudet: Nyt voit suorittaa composer install -komennon. Tämä asentaa riippuvuudet ja luo vendor-kansion. (tai tässä tapauksessa vendor-kansiosta puuttuvat tiedostot)
- composer install  "
+_ composer install_  "
 
 - tän jälkeen antaa database erroria, joka lähti toimimaan sillä että manuaalisesti poisti koko tietokannan PHPMyAdminissa (vrlv3 -> toiminnot -> tuhoa tietokanta), loi sen uudestaan (vasemmalta palkista new -> nimeä vrlv3 -> luo) & manuaalisesti toi sql-tiedostot (vrlv3 -> yläpalkista Tuonti -> tuo sql-tiedostot database-kansiosta järjestyksessä)
 
@@ -41,12 +39,12 @@ Asenna riippuvuudet: Nyt voit suorittaa composer install -komennon. Tämä asent
 Kirjaudu PHPMyAdmin. Klikkaa vasemmalta vrlv3. Klikkaa ylhäältä SQL-välilehti, copypastee alla oleva lomakkeeseen ja klikkaa siirry.
 
  
-CREATE TABLE `vrlv3_groups` (
+` CREATE TABLE `vrlv3_groups` (
   `id` INT NOT NULL AUTO_INCREMENT,
   `name` VARCHAR(255) NOT NULL,
   `description` TEXT,
   `created_at` DATETIME NOT NULL,
   `updated_at` DATETIME NOT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4; `
  
