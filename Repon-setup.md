@@ -38,13 +38,14 @@ _`cd /var/www/html/fuel/application/`_
 _Asenna riippuvuudet: Nyt voit suorittaa composer install -komennon. Tämä asentaa riippuvuudet ja luo vendor-kansion. (tai tässä tapauksessa vendor-kansiosta puuttuvat tiedostot):_
 _`composer install` "_
 
+### Ongelma 2.0
 
-- Tän jälkeen antaa database erroria, joka lähti toimimaan sillä että manuaalisesti poisti koko tietokannan PHPMyAdminissa (vrlv3 -> toiminnot -> tuhoa tietokanta), loi sen uudestaan (vasemmalta palkista new -> nimeä vrlv3 -> luo) & manuaalisesti toi sql-tiedostot (vrlv3 -> yläpalkista Tuonti -> tuo sql-tiedostot database-kansiosta järjestyksessä)
+- Antaa database erroria, joka lähti toimimaan sillä että manuaalisesti poisti koko tietokannan PHPMyAdminissa (vrlv3 -> toiminnot -> tuhoa tietokanta), loi sen uudestaan (vasemmalta palkista new -> nimeä vrlv3 -> luo) & manuaalisesti toi sql-tiedostot (vrlv3 -> yläpalkista Tuonti -> tuo sql-tiedostot database-kansiosta järjestyksessä)
 
 - Tietokannassa ei ole eikä sinne automaattisesti luoda taulukkoa nimeltä vrl3_groups, johon viitataan esim. models/Oikeudet_model.php. tämän takia esim liitto-välilehti ei aukea vaan antaa database erroria.
 ➡️ Ratkaisuna luodaan tietokantaan manuaalisesti groups-taulukko seuraavasti:
 
-Kirjaudu PHPMyAdmin. Klikkaa vasemmalta vrlv3. Klikkaa ylhäältä SQL-välilehti, copypastee alla oleva lomakkeeseen ja klikkaa siirry.
+_Kirjaudu PHPMyAdmin. Klikkaa vasemmalta vrlv3. Klikkaa ylhäältä SQL-välilehti, copypastee alla oleva lomakkeeseen ja klikkaa siirry._
 
  
      CREATE TABLE `vrlv3_groups` (
