@@ -5,11 +5,11 @@
 -> päivitä näiden sisältö readmen mukaan
 
 - käynnistä docker taustalle
-- aja komento: _ docker compose up --build _
+- aja komento: `docker compose up --build`
 
 - PHPMyAdmin toimii hyvin, mutta applikaatio ei pyöri localhostissa vaan antaa erroria
 
-- aja komento:_ docker compose down --volumes _
+- aja komento: `docker compose down --volumes`
 (ei taida olla välttämätön, tällä suljetaan kontit. itse suljin "varmuuden vuoksi" kun suoritin muutoksen Dockerfileen että varmasti muistan myös ajaa kontit takaisin käyntiin)
 
 ongelmat:
@@ -20,16 +20,16 @@ ongelmat:
 -> tekoäly ehdotti ratkaisuna ajaa composer install -komento manuaalisesti Docker-kontin sisällä (yritin lisätä komennon Dockerfileen mutta ei lähtenyt sillä toimimaan):
 
 "Varmista, että kontit ovat käynnissä: Avaa komentorivi ja siirry projektin juurihakemistoon. Aja komento, joka käynnistää kontit ja rakentaa tarvittaessa kuvan uudelleen:
-_ docker compose up --build _
+`docker compose up --build`
 
 Siirry php-apache-konttiin: Avaa uusi komentorivi, ja aja seuraava komento, joka siirtää sinut interaktiiviseen komentotilaan. (huom mulla nimesi automaattisesti kontin php-apache -nimellä, mutta tietysti on mahdollisuus että se on jollain muullakin nimellä) :
-_ docker exec -it php-apache /bin/bash _
+`docker exec -it php-apache /bin/bash`
 
 Siirry projektin hakemistoon: Nyt olet kontin sisällä. Siirry fuel/application-hakemistoon, josta composer.json-tiedosto löytyy:
-_ cd /var/www/html/fuel/application/ _
+`cd /var/www/html/fuel/application/`
 
 Asenna riippuvuudet: Nyt voit suorittaa composer install -komennon. Tämä asentaa riippuvuudet ja luo vendor-kansion. (tai tässä tapauksessa vendor-kansiosta puuttuvat tiedostot)
-_ composer install_  "
+`composer install` "
 
 - tän jälkeen antaa database erroria, joka lähti toimimaan sillä että manuaalisesti poisti koko tietokannan PHPMyAdminissa (vrlv3 -> toiminnot -> tuhoa tietokanta), loi sen uudestaan (vasemmalta palkista new -> nimeä vrlv3 -> luo) & manuaalisesti toi sql-tiedostot (vrlv3 -> yläpalkista Tuonti -> tuo sql-tiedostot database-kansiosta järjestyksessä)
 
@@ -39,12 +39,12 @@ _ composer install_  "
 Kirjaudu PHPMyAdmin. Klikkaa vasemmalta vrlv3. Klikkaa ylhäältä SQL-välilehti, copypastee alla oleva lomakkeeseen ja klikkaa siirry.
 
  
-` CREATE TABLE `vrlv3_groups` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `name` VARCHAR(255) NOT NULL,
-  `description` TEXT,
-  `created_at` DATETIME NOT NULL,
-  `updated_at` DATETIME NOT NULL,
-  PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4; `
+     CREATE TABLE `vrlv3_groups` (
+     `id` INT NOT NULL AUTO_INCREMENT,
+     `name` VARCHAR(255) NOT NULL,
+     `description` TEXT,
+     `created_at` DATETIME NOT NULL,
+     `updated_at` DATETIME NOT NULL,
+     PRIMARY KEY (`id`)
+     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
  
