@@ -1,4 +1,6 @@
-# Mikä Kanban-board?
+# Mikä Kanban board?
+
+[Linkki Kanban Boardille](https://github.com/users/sim-vrl/projects/1/views/1).
 
 * Kanban Board on taulu, joka näyttää tehtävät (GitHub Issues) visuaalisesti eri sarakkeissa.
 * Sarakkeiden määrä riippuu projektissa, tässä käytämme neljää
