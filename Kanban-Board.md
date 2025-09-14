@@ -17,6 +17,10 @@ Kun seuraat boardia, näet nopeasti kokonaiskuvan: mitä on tekeillä juuri nyt,
 
 * Kortti = yksittäinen tehtävä tai ongelma, jonka projekti ratkaisee
 * Kortista näet otsikon, ja klikkaamalla sitä pääset lukemaan tarkemman kuvauksen.
+  * Kortista näet myös kenelle tehtävä on annettu tehtäväksi "Assignee"
+  * Priority: Tehtävän tärkeys aste P0-P3. Kaikista tärkein on P0 ja vähiten tärkein P3
+  * Size: Tehtävän koko, XS-XL. Pienin tehtävä on XS ja suuritöisin XL.
+  * Component: Mihin osa-alueeseen tehtävä liittyy: Registers, Events, Associations, Content, VRL (tämä on sellainen yleinen, jos ei sovi muuhun)
 * Kortin paikka sarakkeessa kertoo, missä vaiheessa työ on.
 
 Usein korteilla on myös labelit (esim. “bugi”, “ominaisuus”, “dokumentaatio”), joista näet tehtävän tyypin.
