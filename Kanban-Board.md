@@ -22,5 +22,3 @@ Kun seuraat boardia, näet nopeasti kokonaiskuvan: mitä on tekeillä juuri nyt,
   * Size: Tehtävän koko, XS-XL. Pienin tehtävä on XS ja suuritöisin XL.
   * Component: Mihin osa-alueeseen tehtävä liittyy: Registers, Events, Associations, Content, VRL (tämä on sellainen yleinen, jos ei sovi muuhun)
 * Kortin paikka sarakkeessa kertoo, missä vaiheessa työ on.
-
-Usein korteilla on myös labelit (esim. “bugi”, “ominaisuus”, “dokumentaatio”), joista näet tehtävän tyypin.
