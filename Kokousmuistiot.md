@@ -1,3 +1,18 @@
+## 21.10.2025 Tekninen tiimi
+
+Paikalla: Dimma, josh & Tilli
+
+- Kokous piti olla jo aikaisemmin, mutta terveydellisistä syistä jouduimme siirtämään.
+- Todettiin kaikilla olleen paljon kiireitä viime aikoina, eikä ajan puutteen vuoksi ollut tullut mitään akuuttia asiaa esiin. Puhuttiin tulevien viikkojen henkilökohtaisista aikatauluista.
+- Varsinaista asialistaa ei tällä kertaa ollut.
+- Puhuttiin pull request-ohjeistuksen tekemisestä, jotta kuka tahansa pääsisi tekemään pieniä tekstimuutoksia. josh lupasi työstää asiaa.
+- Sivuttiin kehitysehdotusta luoda järjestelmä, jotta GitHubiin tehdyt commitit päivittyisivät suoraan VRL:n sivuille ilman, että muutoksia tarvitsisi käydä vielä serverin kautta puskemassa.
+- Puhuttiin seuraavan kokouksen alustavasta aikatauluttamisesta noin kuukauden päähän.
+
+
+***
+
+
 ## 02.09.2025 Tekninen tiimi
 
 **Agenda:**
