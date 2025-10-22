@@ -1,6 +1,6 @@
 **Käyttöönotto**
 - Kloonaa repo
-- Kopioi manuaalisesti Marsun reposta config_skeleton ja database_skeleton tiedostot 
+- Kopioi manuaalisesti [Marsun reposta](https://github.com/marjaananen/vrlv3) config_skeleton ja database_skeleton tiedostot 
   ➡️ nämä kansioon fuel/application/config/
   ➡️ _skeleton pois tiedostojen nimestä
   ➡️ päivitä näiden tiedostojen sisältö readmen mukaan
