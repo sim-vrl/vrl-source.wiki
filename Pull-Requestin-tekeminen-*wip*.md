@@ -1,10 +1,12 @@
 # *work in progress*
 
-Pull Request (PR) tarkoittaa ehdotuksen tekemistä projektin pääkoodiin, joka sijaitsee repositoriossa (repo) GitHubissa. Kuka tahansa GitHub-käyttäjä voi haarukoida (fork) repon, jotta hän pääsee tekemään ehdotuksia GitHubissa oleviin repositorioihin.
+Pull Request (PR) tarkoittaa ehdotuksen tekemistä projektin pääkoodiin, joka sijaitsee repositoriossa (repo) GitHubissa. Kuka tahansa GitHub-käyttäjä voi haarukoida (fork) projektin luodakseen siitä oman kopion, jota kautta hän voi luoda ehdotuksia alkuperäiseen repositorioon. 
 
-PR-prosessi etenee yksinkertaisuudessaan seuraavasti: haarukointi, kloonaaminen, muutosten tekeminen, commitointi, pushaaminen ja pull requestin luominen. PR:n tekeminen ei päivitä tehtyjä muutoksia suoraan projektiin, vaan jonkun contributorin tulee tarkastaa, hyväksyä ja yhdistää (merge) PR projektiin.
+PR-prosessi etenee yksinkertaisuudessaan seuraavasti: haarukointi, kloonaaminen, muutosten tekeminen, "sitoutuminen" (commit), "työntäminen" (push) ja pull requestin luominen.
 
-VRL:n tapauksessa on sovittu, että mitään muutoksia projektiin ei tehdä ilman, että työstetään aktiivisena olevaa ongelmaa (issue), joka on jo listattu GitHubin issues-välilehdelle. Issuet kerätään VRL:n tuen sähköpostista ja VRL:n Discord-palvelimelta ”Koodiongelmat”-kanavalta. Vain contributorit voivat lisätä issueita. Työn alla olevat issuet on nähtävissä [GitHubissa Issues-välilehdellä](https://github.com/sim-vrl/vrl-source/issues). Jokainen muutos tehdään myös omaan haaraansa (branch). Branch tulee nimetä issuen numeron mukaan, eli esim. ”VRL-019”.
+PR:n tekeminen ei päivitä tehtyjä muutoksia suoraan projektiin, vaan teknisen tiimin jäsenen tulee tarkastaa, hyväksyä ja yhdistää (merge) PR projektiin. Hyväksytyn ehdotuksen tehnyt henkilö tulee näkyviin projektin contributoriksi eli ns "kirjoittajaksi". Kuitenkin vain suoran kirjoitusoikeuden omaavat contributorit pystyvät tekemään PR-tarkistuksia ja suoria muutoksia ilman repositorion haarukointia. Kaikilla VRL:n teknisen tiimin jäsenillä on suorat kirjoitusoikeudet projektiin, ja tätä kautta oikeudet ja mahdollisuudet tarkistaa myös muiden tekemiä PR:ia.
+
+VRL:n tapauksessa on sovittu, että mitään muutoksia projektiin ei tehdä ilman, että työstetään aktiivisena olevaa ongelmaa (issue), joka on jo listattu GitHubin issues-välilehdelle. Issuet kerätään VRL:n tuen sähköpostista ja VRL:n Discord-palvelimelta ”Koodiongelmat”-kanavalta. _Vain teknisen tiimin jäsenet voivat lisätä issueita. ??_ Työn alla olevat issuet on nähtävissä [GitHubissa Issues-välilehdellä](https://github.com/sim-vrl/vrl-source/issues). Jokainen muutos tehdään myös omaan haaraansa (branch). Branch tulee nimetä issuen numeron mukaan, eli esim. ”VRL-019”.
 
 ## 1. Haarukoi (fork) repositorio
 Ensimmäinen askel on luoda oma kopio repositoriosta, johon haluat ehdottaa muutosta.
