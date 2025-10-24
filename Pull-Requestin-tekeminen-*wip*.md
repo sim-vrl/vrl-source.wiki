@@ -1,27 +1,58 @@
-# *work in progress*
-
 # Peruskäytännöt
 
-Pull Request (PR) tarkoittaa ehdotuksen tekemistä projektin pääkoodiin, joka sijaitsee repositoriossa (repo) GitHubissa. Kuka tahansa GitHub-käyttäjä voi haarukoida (fork) projektin luodakseen siitä oman kopion, jota kautta hän voi luoda ehdotuksia alkuperäiseen repositorioon. 
+Pull Request (PR) tarkoittaa ehdotuksen tekemistä projektin pääkoodiin, joka sijaitsee projektin oman tilin repositoriossa (repo) GitHubissa. Kuka tahansa GitHub-käyttäjä voi haarukoida (fork) projektin luodakseen siitä oman kopion, jota kautta hän voi luoda ehdotuksia alkuperäiseen repositorioon.
 
-PR-prosessi etenee yksinkertaisuudessaan seuraavasti: haarukointi, kloonaaminen, muutosten tekeminen, "sitoutuminen" (commit), "työntäminen" (push) ja pull requestin luominen.
+Tällä ohjeistuksella voit tehdä tekstimuutoksia VRL:n sivuilla näkyviin teksteihin. Näiden muutosten pull request-prosessi etenee seuraavasti: haarukointi, muutosten tekeminen, "sitoutuminen" (commit) ja pull requestin luominen.
 
-PR:n tekeminen ei päivitä tehtyjä muutoksia suoraan projektiin, vaan teknisen tiimin jäsenen tulee tarkastaa, hyväksyä ja yhdistää (merge) PR projektiin. Hyväksytyn ehdotuksen tehnyt henkilö tulee näkyviin projektin contributoriksi eli ns "kirjoittajaksi". Kuitenkin vain suoran kirjoitusoikeuden omaavat contributorit pystyvät tekemään PR-tarkistuksia ja suoria muutoksia ilman repositorion haarukointia. Kaikilla VRL:n teknisen tiimin jäsenillä on suorat kirjoitusoikeudet projektiin, ja tätä kautta oikeudet ja mahdollisuudet tarkistaa myös muiden tekemiä PR:ia.
-
-VRL:n tapauksessa on sovittu, että mitään muutoksia projektiin ei tehdä ilman, että työstetään aktiivisena olevaa ongelmaa (issue), joka on jo listattu GitHubin issues-välilehdelle. Issuet kerätään VRL:n tuen sähköpostista ja VRL:n Discord-palvelimelta ”Koodiongelmat”-kanavalta. _Vain teknisen tiimin jäsenet voivat lisätä issueita. ??_ Työn alla olevat issuet on nähtävissä [GitHubissa Issues-välilehdellä](https://github.com/sim-vrl/vrl-source/issues). Jokainen muutos tehdään myös omaan haaraansa (branch). Branch tulee nimetä issuen numeron mukaan, eli esim. ”VRL-019”.
+PR:n tekeminen ei päivitä tehtyjä muutoksia suoraan projektiin, vaan teknisen tiimin jäsenen tulee tarkastaa, hyväksyä ja yhdistää (merge) PR projektiin. Hyväksytyn ehdotuksen tehnyt henkilö tulee näkyviin projektin contributoriksi eli ns "kirjoittajaksi". Kuitenkin vain suoran kirjoitusoikeuden omaavat contributorit pystyvät tekemään PR-tarkistuksia. Kaikilla VRL:n teknisen tiimin jäsenillä on suorat kirjoitusoikeudet projektiin, ja tätä kautta oikeudet ja mahdollisuudet tarkistaa myös muiden tekemiä PR:ia.
 
 # Step-by-step ohjeistus pull requestin tekemiseen
 
-## 1. Haarukoi (fork) repositorio
-Ensimmäinen askel on luoda oma kopio repositoriosta, johon haluat ehdottaa muutosta. Sinun tulee olla kirjautuneena GitHub-tilillesi, jotta voit forkata repoja.
-- Mene sen GitHub-repon sivuille, johon haluat ehdottaa muutosta.
-- Napsauta Code-välilehdeltä sivun oikeassa yläkulmassa olevaa Fork-nappia (kuva alla).
-- Tämä luo kopion reposta sinun omalle GitHub-tilille.
+Voidaksesi tehdä muutosehdotuksia, sinun tulee olla kirjautuneena GitHub-tilillesi.
 
-![Repon forkkaus](https://rhyawdd.netlify.app/vrl/1.png)
+## 1. Avaa repositorio
+Avaa VRL:n [repositorio](https://github.com/sim-vrl/vrl-source). 
 
+## 2. Avaa oikea tiedosto
+Sivuilla näkyvät tiedostot sijaitsevat kansiossa /fuel/application/views/. Klikkaa tiedoston nimeä, niin pääset näkemään tiedoston sisällön GitHubissa. Klikkaa oikeassa ylänurkassa olevaa kynän kuvaa päästäksesi muokkaamaan tiedostoa (kuva alla).
 
-## 2. Kloonaa repositorio
-Repositorion kloonaaminen on erilaista riippuen siitä, mitä työkaluja kukakin käyttää. Repon voi kloonata tietokoneen terminaalin kautta tai graafisen käyttöliittymän/editorin, kuten Visual Studio Coden, avulla. Tavasta riippumatta, tietokoneella tulee olla asennettuna [Git-ohjelmisto](https://git-scm.com/). 
+![Muokkaa tiedostoa GitHubissa](https://rhyawdd.netlify.app/vrl/1.png)
 
-Terminaalin käyttö on universaalia ja toimii kaikilla käyttöjärjestelmillä. Terminaalin käyttö saattaa aluksi tuntua monimutkaiselta, jos ei ole käyttänyt sitä ennen. Todellisuudessa se on yleinen, tehokas ja nopea työkalu ohjelmistokehityksessä, ja terminaalin käyttö antaa paremman hallinnan prosessiin.
+## 3. Forkkaa repositorio
+Mikäli et ole aikaisemmin tehnyt muutoksia tähän repositorioon, GitHub pyytää sinua forkkaamaan repon. Klikkaamalla Fork this repository-painiketta, GitHub luo tästä repositoriosta forkin sinun tilillesi (kuva alla).
+
+![GitHub pyytää forkkaamaan repon](https://rhyawdd.netlify.app/vrl/2.png)
+
+Koska sinulla ei ole suoria kirjoitusoikeuksia alkuperäiseen repositorioon, työskentelet nyt sinun tilillesi luodussa versiossa alkuperäisestä reposta (kuva alla).
+
+![Työskentelet omassa repossa](https://rhyawdd.netlify.app/vrl/3.png)
+
+## 4. Luo haluamasi tekstimuutokset
+Voit nyt tehdä muutoksia oman tilisi repositorioon. Tee haluamasi tekstimuutokset ja klikkaa Commit changes. Tässä testiversiossa lisäsimme kappaleen, joka sisältää tekstin "Olemme lisänneet tekstiä tähän osaan, jotta voimme testata pull requestin tekoa." (kuva alla)
+
+![Muutoksen tekeminen](https://rhyawdd.netlify.app/vrl/4.png)
+
+## 5. Commit message
+GitHub pyytää antamaan commit messagen eli ns otsikon muutokselle. Voit myös lisätä enemmän kuvailutekstiä, mikäli tunnet tarpeelliseksi selittää tehtyjä muutoksia enemmän. Hyvä otsikko on avaava, eikä kuvailua välttämättä tarvita. (kuva alla)
+
+![Commit message](https://rhyawdd.netlify.app/vrl/5.png)
+
+## 6. Muutoksen vertaaminen
+Seuraavaksi GitHub avaa sivun, jossa voit vertailla tekemiäsi muutoksia alkuperäisen repositorion versioon. Pääset eteenpäin klikkaamalla vihreää buttonia "Create pull request". (kuva alla)
+
+![Muutoksen vertaaminen](https://rhyawdd.netlify.app/vrl/6.png)
+
+## 7. Luo pull request
+Tässä pääset vielä kuvailemaan tarkemmin tekemääsi muutosehdotusta. Klikkaamalla alla olevan kuvan mukaisesti Create pull request, se lähtee tekniselle tiimille tarkastukseen.
+
+![Pull requestin teko](https://rhyawdd.netlify.app/vrl/7.png)
+
+## 8. Tarkastele tehtyjä PR:ia
+Nyt tekemäsi ehdotus on teknisen tiimin tarkasteltavana. Avoimien pull requestien määrän näkee Pull requests-välilehdeltä. Näemme, että tekemämme PR on mennyt läpi. (kuva alla)
+
+![PR-listaus](https://rhyawdd.netlify.app/vrl/8.png)
+
+## 9. Suljetut PR:t
+Pull request-välilehdeltä näet avoimet (tarkastettavana olevat, edellisessä kuvassa) ja suljetut PR:t (kuva alla). Hyväksytyt PR:t on merkattu violetilla haaran kuvalla ja hylätyt punaisella.
+
+![Suljetut PR:t](https://rhyawdd.netlify.app/vrl/9.png)
