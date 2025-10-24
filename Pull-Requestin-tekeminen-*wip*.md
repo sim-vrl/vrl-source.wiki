@@ -13,7 +13,7 @@ VRL:n tapauksessa on sovittu, että mitään muutoksia projektiin ei tehdä ilma
 # Step-by-step ohjeistus pull requestin tekemiseen
 
 ## 1. Haarukoi (fork) repositorio
-Ensimmäinen askel on luoda oma kopio repositoriosta, johon haluat ehdottaa muutosta.
+Ensimmäinen askel on luoda oma kopio repositoriosta, johon haluat ehdottaa muutosta. Sinun tulee olla kirjautuneena GitHub-tilillesi, jotta voit forkata repoja.
 - Mene sen GitHub-repon sivuille, johon haluat ehdottaa muutosta.
 - Napsauta sivun oikeassa yläkulmassa olevaa Fork-nappia.
 - Tämä luo kopion reposta sinun omalle GitHub-tilille.
