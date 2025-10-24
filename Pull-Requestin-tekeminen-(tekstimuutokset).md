@@ -38,7 +38,7 @@ GitHub pyytää antamaan commit messagen eli ns otsikon muutokselle. Voit myös 
 ![Commit message](https://rhyawdd.netlify.app/vrl/5.png)
 
 ## 6. Muutoksen vertaaminen
-Seuraavaksi GitHub avaa sivun, jossa voit vertailla tekemiäsi muutoksia alkuperäisen repositorion versioon. Pääset eteenpäin klikkaamalla vihreää buttonia "Create pull request". (kuva alla)
+Seuraavaksi GitHub avaa sivun, jossa voit vertailla tekemiäsi muutoksia alkuperäisen repositorion versioon. Pääset eteenpäin klikkaamalla vihreää buttonia "Create pull request". Lisätyt muutokset näkyvät korostetusti vihreällä tässä vertailukohdassa. Poistetut näkyisivät punaisena, mutta tässä testissä emme poistaneet tiedostosta mitään, jolloin sitä ei myöskään tässä näy. (kuva alla)
 
 ![Muutoksen vertaaminen](https://rhyawdd.netlify.app/vrl/6.png)
 
