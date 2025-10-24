@@ -23,7 +23,7 @@ Mikäli et ole aikaisemmin tehnyt muutoksia tähän repositorioon, GitHub pyytä
 
 ![GitHub pyytää forkkaamaan repon](https://rhyawdd.netlify.app/vrl/2.png)
 
-Koska sinulla ei ole suoria kirjoitusoikeuksia alkuperäiseen repositorioon, työskentelet nyt sinun tilillesi luodussa versiossa alkuperäisestä reposta (kuva alla).
+Koska sinulla ei ole suoria kirjoitusoikeuksia alkuperäiseen repositorioon, työskentelet nyt forkissa - eli sinun tilillesi luodussa versiossa alkuperäisestä reposta (kuva alla).
 
 ![Työskentelet omassa repossa](https://rhyawdd.netlify.app/vrl/3.png)
 
