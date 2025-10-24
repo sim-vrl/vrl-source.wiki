@@ -43,7 +43,7 @@ Seuraavaksi GitHub avaa sivun, jossa voit vertailla tekemiäsi muutoksia alkuper
 ![Muutoksen vertaaminen](https://rhyawdd.netlify.app/vrl/6.png)
 
 ## 7. Luo pull request
-Tässä pääset vielä kuvailemaan tarkemmin tekemääsi muutosehdotusta. Klikkaamalla alla olevan kuvan mukaisesti Create pull request, se lähtee tekniselle tiimille tarkastukseen.
+Tässä pääset vielä kuvailemaan tarkemmin tekemääsi muutosehdotusta. Klikkaamalla alla olevan kuvan mukaisesti Create pull request, se lähtee tekniselle tiimille tarkastukseen. Kun tekninen tiimi kommentoi PR:ia, saat siitä sähköposti-ilmoituksen, jos olet sallinut ne tilisi asetuksista.
 
 ![Pull requestin teko](https://rhyawdd.netlify.app/vrl/7.png)
 
