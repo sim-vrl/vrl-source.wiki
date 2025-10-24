@@ -14,7 +14,7 @@ Voidaksesi tehdä muutosehdotuksia, sinun tulee olla kirjautuneena GitHub-tilill
 Avaa VRL:n [repositorio](https://github.com/sim-vrl/vrl-source). 
 
 ## 2. Avaa oikea tiedosto
-Sivuilla näkyvät tiedostot sijaitsevat kansiossa /fuel/application/views/. Klikkaa tiedoston nimeä, niin pääset näkemään tiedoston sisällön GitHubissa. Klikkaa oikeassa ylänurkassa olevaa kynän kuvaa päästäksesi muokkaamaan tiedostoa (kuva alla).
+Sivuilla näkyvät tiedostot sijaitsevat kansiossa /fuel/application/views/. Klikkaa tiedoston nimeä, niin pääset näkemään tiedoston sisällön GitHubissa. Klikkaa oikeassa ylänurkassa olevaa kynän kuvaa päästäksesi muokkaamaan tiedostoa (kuva alla). Tässä kuvassa muokkaamme (Ohjeet rekisteröintiin-sivun)[https://virtuaalihevoset.net/virtuaalihevoset/rekisterointi/ohjeet] tekstiä. Tämä tiedosto sijaitsee vielä hevoset-alakansiossa views-kansion sisällä.
 
 ![Muokkaa tiedostoa GitHubissa](https://rhyawdd.netlify.app/vrl/1.png)
 
