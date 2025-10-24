@@ -33,7 +33,7 @@ Voit nyt tehdä muutoksia oman tilisi repositorioon. Tee haluamasi tekstimuutoks
 ![Muutoksen tekeminen](https://rhyawdd.netlify.app/vrl/4.png)
 
 ## 5. Commit message
-GitHub pyytää antamaan commit messagen eli ns otsikon muutokselle. Voit myös lisätä enemmän kuvailutekstiä, mikäli tunnet tarpeelliseksi selittää tehtyjä muutoksia enemmän. Hyvä otsikko on avaava, eikä kuvailua välttämättä tarvita. (kuva alla)
+GitHub pyytää antamaan commit messagen eli ns otsikon muutokselle. Voit myös lisätä enemmän kuvailutekstiä, mikäli tunnet tarpeelliseksi selittää tehtyjä muutoksia enemmän. Hyvä otsikko on kompakti ja avaava, eikä kuvailua välttämättä tarvita. (kuva alla)
 
 ![Commit message](https://rhyawdd.netlify.app/vrl/5.png)
 
