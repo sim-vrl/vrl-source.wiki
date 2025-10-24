@@ -15,6 +15,13 @@ VRL:n tapauksessa on sovittu, että mitään muutoksia projektiin ei tehdä ilma
 ## 1. Haarukoi (fork) repositorio
 Ensimmäinen askel on luoda oma kopio repositoriosta, johon haluat ehdottaa muutosta. Sinun tulee olla kirjautuneena GitHub-tilillesi, jotta voit forkata repoja.
 - Mene sen GitHub-repon sivuille, johon haluat ehdottaa muutosta.
-- Napsauta sivun oikeassa yläkulmassa olevaa Fork-nappia.
+- Napsauta Code-välilehdeltä sivun oikeassa yläkulmassa olevaa Fork-nappia (kuva alla).
 - Tämä luo kopion reposta sinun omalle GitHub-tilille.
+
 ![Repon forkkaus](https://rhyawdd.netlify.app/vrl/1.png)
+
+
+## 2. Kloonaa repositorio
+Repositorion kloonaaminen on erilaista riippuen siitä, mitä työkaluja kukakin käyttää. Repon voi kloonata tietokoneen terminaalin kautta tai graafisen käyttöliittymän/editorin, kuten Visual Studio Coden, avulla. Tavasta riippumatta, tietokoneella tulee olla asennettuna [Git-ohjelmisto](https://git-scm.com/). 
+
+Terminaalin käyttö on universaalia ja toimii kaikilla käyttöjärjestelmillä. Terminaalin käyttö saattaa aluksi tuntua monimutkaiselta, jos ei ole käyttänyt sitä ennen. Todellisuudessa se on yleinen, tehokas ja nopea työkalu ohjelmistokehityksessä, ja terminaalin käyttö antaa paremman hallinnan prosessiin.
