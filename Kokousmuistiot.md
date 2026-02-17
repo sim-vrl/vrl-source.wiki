@@ -1,3 +1,29 @@
+## 27.2.2026 Ylläpidon palaveri
+
+Paikalla: Dimma, josh, Premlin, Lithy, Manta & Tilli
+
+- Käytiin läpi tiimien tämän hetkistä miehitystä ja rekrytarvetta. 
+-- Toimintatiimi: Manta
+-- Rekisteritiimi: Sabo & ansqqu (Lithyllä pieni rooli)
+-- Tekninen tiimi: Tilli, Dimma & josh (Mr January)
+-- Viestintätiimi: Dimma & Premlin
+
+- Keskusteltiin toimintatiimin varsinaisista tehtävistä ja siitä, voiko muiden tiimien jäsenet auttaa tämän hetkisessä tilanteessa (pienissä hommissa voi). Tiimin tehtävälistalla paljon "pitkän kaavan kehitystoimintaa", esim. kansainvälistymisen suhteen, joka vaatisi innostuneen ja sitoutuneen tiimin ja oma-aloitteiset tekijät, jotka keskenään pystyvät jakamaan työtehtäviä ja toimimaan aktiivisesti yhteisten tavoitteiden eteen.
+- Rekisteritiimin miehitys tiimin itsensä mukaan ok niin kauan kun kumpikaan ei tipu pois.
+- Teknisessä tiimissä jatkuva pula osaavista tekijöistä, korjattavaa ja kehitettävää on paljon, eikä kaikki ole niin pieniä korjauksia.
+- Viestintätiimi on ok.
+
+- Avataan rekry erit. toiminta- & teknisiin tiimeihin, kuitenkin korostaen, että tervetuloa kaikkiin tiimeihin ja vaikka kokeilemaan, eikä vaadita "kuuta taivaalta". Viestintätiimi hoitaa rekryn avaamisen.
+- Kontaktoidaan aikaisemmin liiton suuntaan kontaktia ottanut harrastaja, onko hänellä edelleen kiinnostusta yp-hommiin.
+- Domain & meili siirtyy Dimmalle, koska siellä myös AWS. Helpompi muistaa, että tunnukset on keskitetysti yhden ihmisen takana eikä hajautettuna monelle jäsenelle. Dimma hoitaa kirjautumistiedot tietoon myös jollekin toiselle.
+
+Nopeasti puhuttu:
+- viestintätiimin tavoitteista aktivisoida Instagram-tiliä säännöllisillä päivityksillä ja esim. talliesittelyillä ja
+- teknisen tiimin haasteista kehitettävien asioiden priorisoinnin ja testidatan suhteen.
+
+
+***
+
 ## 21.10.2025 Tekninen tiimi
 
 Paikalla: Dimma, josh & Tilli
