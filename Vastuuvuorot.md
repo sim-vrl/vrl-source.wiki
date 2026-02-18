@@ -1,4 +1,4 @@
-Tarkistetaan Discord & meili onko uusia tikettejä ja GitHub onko uusia pull requesteja.
+Tarkistetaan Discord & meili onko uusia tikettejä ja GitHub  onko uusia pull requesteja.
 
 | Viikko  | Vastuuhenkilö  |
 |---|---|
