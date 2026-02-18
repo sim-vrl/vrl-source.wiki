@@ -1,3 +1,5 @@
+Tarkistetaan Discord & meili onko uusia tikettejä ja GitHubi onko uusia pull requesteja.
+
 | Viikko  | Vastuuhenkilö  |
 |---|---|
 | Vko 9 (23.2.-1.3.)  |  josh  |
